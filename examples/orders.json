@@ -1,0 +1,80 @@
+[
+  {
+    "city": "Москва",
+    "seller": "Демо-поставщик",
+    "sellercontact": "Технический отдел",
+    "reply": "sales@troya.example",
+    "test": true,
+    "mode": "Пример",
+    "days": 14,
+    "transport": "Тариф вручную",
+    "scheme": "Терминал — терминал",
+    "pack": "NOMAD",
+    "company": "Учебный центр «Пример 1»",
+    "subject": "Мебель для учебных классов",
+    "lines": [
+      [
+        "DEMO-D",
+        100
+      ],
+      [
+        "DEMO-C",
+        200
+      ]
+    ],
+    "origin": "Омск",
+    "destination": "Москва",
+    "carrier": "Демо-ТК",
+    "charge": 120000,
+    "transit": "6–8",
+    "comment": "Учебный расчёт. Все цены и условия вымышлены."
+  },
+  {
+    "city": "Москва",
+    "seller": "Демо-поставщик",
+    "sellercontact": "Технический отдел",
+    "reply": "sales@troya.example",
+    "test": true,
+    "mode": "Пример",
+    "days": 14,
+    "transport": "Самовывоз",
+    "scheme": "Терминал — терминал",
+    "pack": "Вручную",
+    "company": "Библиотека «Пример 2»",
+    "subject": "Мебель для читального зала",
+    "lines": [
+      [
+        "DEMO-L",
+        10
+      ],
+      [
+        "DEMO-C",
+        12
+      ]
+    ]
+  },
+  {
+    "city": "Москва",
+    "seller": "Демо-поставщик",
+    "sellercontact": "Технический отдел",
+    "reply": "sales@troya.example",
+    "test": true,
+    "mode": "Пример",
+    "days": 14,
+    "transport": "Самовывоз",
+    "scheme": "Терминал — терминал",
+    "pack": "Вручную",
+    "company": "Мастерская «Пример 3»",
+    "subject": "Мебель для практикума",
+    "lines": [
+      [
+        "DEMO-W1",
+        5
+      ],
+      [
+        "DEMO-W2",
+        4
+      ]
+    ]
+  }
+]
